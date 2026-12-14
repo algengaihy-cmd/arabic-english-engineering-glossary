@@ -1,0 +1,1136 @@
+[
+ {
+  "english": "lake level",
+  "arabic": "منسوب البحيرة",
+  "domain": "water/hydrology",
+  "notes": ""
+ },
+ {
+  "english": "discharges / releases",
+  "arabic": "التصرفات المنطلقة",
+  "domain": "water/hydrology",
+  "notes": "discharges released downstream of Owen Dam"
+ },
+ {
+  "english": "natural discharges",
+  "arabic": "التصرفات الطبيعية",
+  "domain": "water/hydrology",
+  "notes": ""
+ },
+ {
+  "english": "Agreed Curve",
+  "arabic": "المنحنى المتفق عليه",
+  "domain": "water/hydrology",
+  "notes": "Lake Victoria release rule curve"
+ },
+ {
+  "english": "hydrological characteristics",
+  "arabic": "السمات الهيدرولوجية",
+  "domain": "water/hydrology",
+  "notes": ""
+ },
+ {
+  "english": "groundwater",
+  "arabic": "المياه الجوفية",
+  "domain": "water/hydrology",
+  "notes": ""
+ },
+ {
+  "english": "coastal aquifer",
+  "arabic": "الخزان الجوفي الساحلي",
+  "domain": "water/hydrology",
+  "notes": ""
+ },
+ {
+  "english": "freshwater head",
+  "arabic": "منسوب المياه العذبة (الضاغط)",
+  "domain": "water/hydrology",
+  "notes": ""
+ },
+ {
+  "english": "groundwater abstraction",
+  "arabic": "السحب من المياه الجوفية",
+  "domain": "water/hydrology",
+  "notes": "السحب الجائر = over-abstraction"
+ },
+ {
+  "english": "over-abstraction",
+  "arabic": "السحب الجائر",
+  "domain": "water/hydrology",
+  "notes": ""
+ },
+ {
+  "english": "natural recharge",
+  "arabic": "التغذية الطبيعية",
+  "domain": "water/hydrology",
+  "notes": ""
+ },
+ {
+  "english": "sea-level rise",
+  "arabic": "ارتفاع منسوب البحر",
+  "domain": "water/hydrology",
+  "notes": ""
+ },
+ {
+  "english": "hydraulic conductivity",
+  "arabic": "النفاذية (الموصلية الهيدروليكية)",
+  "domain": "water/hydrology",
+  "notes": "he uses نفاذية for K and Kfill"
+ },
+ {
+  "english": "fill hydraulic conductivity (Kfill)",
+  "arabic": "نفاذية مادة الردم",
+  "domain": "water/hydrology",
+  "notes": ""
+ },
+ {
+  "english": "boundary conditions",
+  "arabic": "الشروط الحدودية",
+  "domain": "water/hydrology",
+  "notes": ""
+ },
+ {
+  "english": "numerical modelling framework",
+  "arabic": "إطار النمذجة العددية",
+  "domain": "water/hydrology",
+  "notes": ""
+ },
+ {
+  "english": "quasi-steady state",
+  "arabic": "حالة شبه الاستقرار",
+  "domain": "water/hydrology",
+  "notes": ""
+ },
+ {
+  "english": "sensitivity analysis",
+  "arabic": "تحليل الحساسية",
+  "domain": "water/hydrology",
+  "notes": ""
+ },
+ {
+  "english": "dispersivity (longitudinal/transverse)",
+  "arabic": "الانتشارية (الطولية/العرضية)",
+  "domain": "water/hydrology",
+  "notes": ""
+ },
+ {
+  "english": "porosity",
+  "arabic": "المسامية",
+  "domain": "water/hydrology",
+  "notes": ""
+ },
+ {
+  "english": "saturated thickness",
+  "arabic": "السمك المشبع",
+  "domain": "water/hydrology",
+  "notes": ""
+ },
+ {
+  "english": "catchment",
+  "arabic": "حوض التجميع (المستجمع المائي)",
+  "domain": "water/hydrology",
+  "notes": ""
+ },
+ {
+  "english": "inflow / outflow",
+  "arabic": "التدفق الداخل / الخارج",
+  "domain": "water/hydrology",
+  "notes": ""
+ },
+ {
+  "english": "actual flows",
+  "arabic": "التدفقات الفعلية",
+  "domain": "water/hydrology",
+  "notes": ""
+ },
+ {
+  "english": "evapotranspiration",
+  "arabic": "البخر-نتح",
+  "domain": "water/hydrology",
+  "notes": ""
+ },
+ {
+  "english": "reference evapotranspiration (ETo)",
+  "arabic": "البخر-نتح المرجعي",
+  "domain": "water/hydrology",
+  "notes": ""
+ },
+ {
+  "english": "crop evapotranspiration (ETc)",
+  "arabic": "البخر-نتح للمحصول",
+  "domain": "water/hydrology",
+  "notes": ""
+ },
+ {
+  "english": "crop coefficient (Kc)",
+  "arabic": "معامل المحصول",
+  "domain": "water/hydrology",
+  "notes": ""
+ },
+ {
+  "english": "water balance",
+  "arabic": "الميزان المائي",
+  "domain": "water/hydrology",
+  "notes": ""
+ },
+ {
+  "english": "flood / flooding",
+  "arabic": "فيضان / غمر",
+  "domain": "water/hydrology",
+  "notes": "press report topic"
+ },
+ {
+  "english": "rainfall",
+  "arabic": "الأمطار (الهطول)",
+  "domain": "water/hydrology",
+  "notes": "press report topic"
+ },
+ {
+  "english": "climate variability",
+  "arabic": "التغيرات المناخية",
+  "domain": "water/hydrology",
+  "notes": ""
+ },
+ {
+  "english": "aquitard",
+  "arabic": "الطبقة شبه المنفذة",
+  "domain": "water/hydrology",
+  "notes": "English practice word"
+ },
+ {
+  "english": "subsidence",
+  "arabic": "الهبوط الأرضي",
+  "domain": "water/hydrology",
+  "notes": "English practice word"
+ },
+ {
+  "english": "floodplain",
+  "arabic": "السهل الفيضي",
+  "domain": "water/hydrology",
+  "notes": "English practice word"
+ },
+ {
+  "english": "thalweg",
+  "arabic": "خط أعمق نقطة في المجرى",
+  "domain": "water/hydrology",
+  "notes": "English practice word"
+ },
+ {
+  "english": "irrigation",
+  "arabic": "الري",
+  "domain": "irrigation",
+  "notes": ""
+ },
+ {
+  "english": "drainage",
+  "arabic": "الصرف",
+  "domain": "irrigation",
+  "notes": ""
+ },
+ {
+  "english": "canal",
+  "arabic": "ترعة / قناة",
+  "domain": "irrigation",
+  "notes": ""
+ },
+ {
+  "english": "head regulator",
+  "arabic": "قنطرة حجز / منظم",
+  "domain": "irrigation",
+  "notes": ""
+ },
+ {
+  "english": "water duty / requirements",
+  "arabic": "المقنن المائي / الاحتياجات المائية",
+  "domain": "irrigation",
+  "notes": ""
+ },
+ {
+  "english": "irrigation efficiency",
+  "arabic": "كفاءة الري",
+  "domain": "irrigation",
+  "notes": ""
+ },
+ {
+  "english": "land reclamation (agricultural)",
+  "arabic": "استصلاح الأراضي",
+  "domain": "irrigation",
+  "notes": ""
+ },
+ {
+  "english": "salinization",
+  "arabic": "التملح",
+  "domain": "irrigation",
+  "notes": "حماية الخزانات من التملح"
+ },
+ {
+  "english": "waterlogging",
+  "arabic": "التغدق",
+  "domain": "irrigation",
+  "notes": ""
+ },
+ {
+  "english": "leaching",
+  "arabic": "الغسيل (لملوحة التربة)",
+  "domain": "irrigation",
+  "notes": ""
+ },
+ {
+  "english": "seawater intrusion (SI)",
+  "arabic": "تداخل مياه البحر",
+  "domain": "marine/coastal",
+  "notes": ""
+ },
+ {
+  "english": "saline wedge",
+  "arabic": "اللسان الملحي",
+  "domain": "marine/coastal",
+  "notes": ""
+ },
+ {
+  "english": "wedge toe",
+  "arabic": "مقدمة اللسان الملحي",
+  "domain": "marine/coastal",
+  "notes": ""
+ },
+ {
+  "english": "mixing zone",
+  "arabic": "منطقة الخلط",
+  "domain": "marine/coastal",
+  "notes": ""
+ },
+ {
+  "english": "isochlor (50%)",
+  "arabic": "خط تساوي التركيز (50%)",
+  "domain": "marine/coastal",
+  "notes": ""
+ },
+ {
+  "english": "cut-off wall",
+  "arabic": "الجدار القاطع",
+  "domain": "marine/coastal",
+  "notes": ""
+ },
+ {
+  "english": "subsurface dam",
+  "arabic": "السد تحت السطحي",
+  "domain": "marine/coastal",
+  "notes": ""
+ },
+ {
+  "english": "physical / subsurface barriers",
+  "arabic": "الحواجز المادية / تحت السطحية",
+  "domain": "marine/coastal",
+  "notes": ""
+ },
+ {
+  "english": "structural interventions",
+  "arabic": "التدخلات الإنشائية",
+  "domain": "marine/coastal",
+  "notes": ""
+ },
+ {
+  "english": "hybrid systems",
+  "arabic": "الأنظمة الهجينة",
+  "domain": "marine/coastal",
+  "notes": ""
+ },
+ {
+  "english": "land reclamation (coastal)",
+  "arabic": "استصلاح الأراضي (الساحلية)",
+  "domain": "marine/coastal",
+  "notes": ""
+ },
+ {
+  "english": "reclamation width",
+  "arabic": "عرض منطقة الاستصلاح",
+  "domain": "marine/coastal",
+  "notes": ""
+ },
+ {
+  "english": "fill material",
+  "arabic": "مادة الردم",
+  "domain": "marine/coastal",
+  "notes": ""
+ },
+ {
+  "english": "low-permeability fill",
+  "arabic": "الردم منخفض النفاذية",
+  "domain": "marine/coastal",
+  "notes": ""
+ },
+ {
+  "english": "shoreline",
+  "arabic": "خط الشاطئ",
+  "domain": "marine/coastal",
+  "notes": ""
+ },
+ {
+  "english": "barrier location / penetration depth",
+  "arabic": "موقع الحاجز / عمق الحاجز",
+  "domain": "marine/coastal",
+  "notes": ""
+ },
+ {
+  "english": "dam crest",
+  "arabic": "قمة السد",
+  "domain": "marine/coastal",
+  "notes": ""
+ },
+ {
+  "english": "reduction efficiency (η)",
+  "arabic": "كفاءة الخفض",
+  "domain": "marine/coastal",
+  "notes": ""
+ },
+ {
+  "english": "standalone solution",
+  "arabic": "الحل المنفرد",
+  "domain": "marine/coastal",
+  "notes": ""
+ },
+ {
+  "english": "shore protection",
+  "arabic": "حماية الشواطئ",
+  "domain": "marine/coastal",
+  "notes": ""
+ },
+ {
+  "english": "marine barriers",
+  "arabic": "الحواجز البحرية",
+  "domain": "marine/coastal",
+  "notes": ""
+ },
+ {
+  "english": "breakwater",
+  "arabic": "حاجز أمواج",
+  "domain": "marine/coastal",
+  "notes": ""
+ },
+ {
+  "english": "quay / berth",
+  "arabic": "رصيف بحري / مرسى",
+  "domain": "marine/coastal",
+  "notes": ""
+ },
+ {
+  "english": "dredging",
+  "arabic": "التكريك",
+  "domain": "marine/coastal",
+  "notes": ""
+ },
+ {
+  "english": "navigation aids",
+  "arabic": "المساعدات الملاحية",
+  "domain": "marine/coastal",
+  "notes": ""
+ },
+ {
+  "english": "tide / tidal dynamics",
+  "arabic": "المد والجزر / ديناميكية المد",
+  "domain": "marine/coastal",
+  "notes": ""
+ },
+ {
+  "english": "wave height",
+  "arabic": "ارتفاع الموجة",
+  "domain": "marine/coastal",
+  "notes": ""
+ },
+ {
+  "english": "armour units (e.g. Core-Loc)",
+  "arabic": "وحدات الحماية الخرسانية",
+  "domain": "marine/coastal",
+  "notes": ""
+ },
+ {
+  "english": "aquatic weeds",
+  "arabic": "الحشائش المائية",
+  "domain": "aquatic weeds/environment",
+  "notes": ""
+ },
+ {
+  "english": "aquatic weed control",
+  "arabic": "مقاومة الحشائش المائية",
+  "domain": "aquatic weeds/environment",
+  "notes": "he uses مقاومة not مكافحة in official name"
+ },
+ {
+  "english": "Egyptian–Ugandan Aquatic Weeds Control Project",
+  "arabic": "المشروع المصري الأوغندي لمقاومة الحشائش المائية بالبحيرات العظمى",
+  "domain": "aquatic weeds/environment",
+  "notes": "Phase 6 = المرحلة السادسة"
+ },
+ {
+  "english": "mechanical control",
+  "arabic": "المقاومة الميكانيكية",
+  "domain": "aquatic weeds/environment",
+  "notes": ""
+ },
+ {
+  "english": "manual removal",
+  "arabic": "الإزالة اليدوية",
+  "domain": "aquatic weeds/environment",
+  "notes": ""
+ },
+ {
+  "english": "biological control",
+  "arabic": "المقاومة البيولوجية",
+  "domain": "aquatic weeds/environment",
+  "notes": ""
+ },
+ {
+  "english": "weed harvesting",
+  "arabic": "حصاد الحشائش",
+  "domain": "aquatic weeds/environment",
+  "notes": ""
+ },
+ {
+  "english": "clearing / clearance works",
+  "arabic": "أعمال التطهيرات",
+  "domain": "aquatic weeds/environment",
+  "notes": "تطهيرات الحشائش"
+ },
+ {
+  "english": "water hyacinth (Eichhornia crassipes)",
+  "arabic": "ورد النيل",
+  "domain": "aquatic weeds/environment",
+  "notes": ""
+ },
+ {
+  "english": "Kariba weed (Salvinia molesta)",
+  "arabic": "سلفينيا (حشيشة كاريبا)",
+  "domain": "aquatic weeds/environment",
+  "notes": ""
+ },
+ {
+  "english": "water lettuce (Pistia stratiotes)",
+  "arabic": "خس الماء",
+  "domain": "aquatic weeds/environment",
+  "notes": ""
+ },
+ {
+  "english": "papyrus (Cyperus papyrus)",
+  "arabic": "البردي",
+  "domain": "aquatic weeds/environment",
+  "notes": ""
+ },
+ {
+  "english": "cattail (Typha spp.)",
+  "arabic": "البوص / التيفا",
+  "domain": "aquatic weeds/environment",
+  "notes": ""
+ },
+ {
+  "english": "alligator weed",
+  "arabic": "حشيشة التمساح",
+  "domain": "aquatic weeds/environment",
+  "notes": ""
+ },
+ {
+  "english": "hydrilla",
+  "arabic": "الهيدريلا",
+  "domain": "aquatic weeds/environment",
+  "notes": ""
+ },
+ {
+  "english": "floating / emergent / submerged weeds",
+  "arabic": "حشائش عائمة / بارزة / مغمورة",
+  "domain": "aquatic weeds/environment",
+  "notes": ""
+ },
+ {
+  "english": "weed cover / density",
+  "arabic": "الغطاء النباتي / كثافة الحشائش",
+  "domain": "aquatic weeds/environment",
+  "notes": ""
+ },
+ {
+  "english": "barriers (weed barriers)",
+  "arabic": "الحواجز (حواجز الحشائش)",
+  "domain": "aquatic weeds/environment",
+  "notes": "barriers course Oct 2026"
+ },
+ {
+  "english": "landing site",
+  "arabic": "موقع الإنزال (السمكي)",
+  "domain": "aquatic weeds/environment",
+  "notes": ""
+ },
+ {
+  "english": "fish market",
+  "arabic": "سوق الأسماك / السوق السمكي",
+  "domain": "aquatic weeds/environment",
+  "notes": ""
+ },
+ {
+  "english": "fresh fish building",
+  "arabic": "مبنى الأسماك الطازجة",
+  "domain": "aquatic weeds/environment",
+  "notes": ""
+ },
+ {
+  "english": "dried fish building",
+  "arabic": "مبنى الأسماك المجففة",
+  "domain": "aquatic weeds/environment",
+  "notes": ""
+ },
+ {
+  "english": "fisheries",
+  "arabic": "الثروة السمكية / مصايد الأسماك",
+  "domain": "aquatic weeds/environment",
+  "notes": ""
+ },
+ {
+  "english": "livelihoods",
+  "arabic": "سبل العيش",
+  "domain": "aquatic weeds/environment",
+  "notes": ""
+ },
+ {
+  "english": "wetland",
+  "arabic": "الأراضي الرطبة",
+  "domain": "aquatic weeds/environment",
+  "notes": ""
+ },
+ {
+  "english": "eutrophication",
+  "arabic": "الإثراء الغذائي",
+  "domain": "aquatic weeds/environment",
+  "notes": ""
+ },
+ {
+  "english": "dissolved oxygen",
+  "arabic": "الأكسجين الذائب",
+  "domain": "aquatic weeds/environment",
+  "notes": ""
+ },
+ {
+  "english": "water quality",
+  "arabic": "جودة المياه",
+  "domain": "aquatic weeds/environment",
+  "notes": ""
+ },
+ {
+  "english": "biomass",
+  "arabic": "الكتلة الحيوية",
+  "domain": "aquatic weeds/environment",
+  "notes": ""
+ },
+ {
+  "english": "environmental impact",
+  "arabic": "الأثر البيئي",
+  "domain": "aquatic weeds/environment",
+  "notes": ""
+ },
+ {
+  "english": "sustainability",
+  "arabic": "الاستدامة",
+  "domain": "aquatic weeds/environment",
+  "notes": "دعم استدامتها"
+ },
+ {
+  "english": "civil works",
+  "arabic": "الأعمال المدنية / المنشآت المدنية",
+  "domain": "civil works/quantities",
+  "notes": ""
+ },
+ {
+  "english": "interim payment certificate",
+  "arabic": "مستخلص جارٍ",
+  "domain": "civil works/quantities",
+  "notes": "latest No. 33 (Nov 2026)"
+ },
+ {
+  "english": "bill of quantities (BOQ)",
+  "arabic": "جدول الكميات / مقايسة الأعمال",
+  "domain": "civil works/quantities",
+  "notes": ""
+ },
+ {
+  "english": "quantity takeoff / surveying",
+  "arabic": "حصر الكميات",
+  "domain": "civil works/quantities",
+  "notes": ""
+ },
+ {
+  "english": "completion percentage",
+  "arabic": "نسبة التنفيذ / نسبة الإنجاز",
+  "domain": "civil works/quantities",
+  "notes": "نسبة تنفيذ أعمال..."
+ },
+ {
+  "english": "work order",
+  "arabic": "أمر الشغل",
+  "domain": "civil works/quantities",
+  "notes": "توجيه أمر الشغل القادم"
+ },
+ {
+  "english": "additional works",
+  "arabic": "الأعمال الإضافية",
+  "domain": "civil works/quantities",
+  "notes": ""
+ },
+ {
+  "english": "contractor / executing company",
+  "arabic": "الشركة المنفذة / المقاول",
+  "domain": "civil works/quantities",
+  "notes": "شركة وادي النيل للمقاولات والاستثمارات العقارية"
+ },
+ {
+  "english": "supervision committee",
+  "arabic": "لجنة الإشراف",
+  "domain": "civil works/quantities",
+  "notes": ""
+ },
+ {
+  "english": "executive position / progress status",
+  "arabic": "الموقف التنفيذي",
+  "domain": "civil works/quantities",
+  "notes": ""
+ },
+ {
+  "english": "equipment maintenance",
+  "arabic": "صيانة المعدات",
+  "domain": "civil works/quantities",
+  "notes": ""
+ },
+ {
+  "english": "equipment relocation",
+  "arabic": "ترحيل المعدات",
+  "domain": "civil works/quantities",
+  "notes": ""
+ },
+ {
+  "english": "technical inspection committee",
+  "arabic": "اللجنة الفنية (للفحص)",
+  "domain": "civil works/quantities",
+  "notes": ""
+ },
+ {
+  "english": "mesh metal fence",
+  "arabic": "السياج المعدني الشبكي",
+  "domain": "civil works/quantities",
+  "notes": ""
+ },
+ {
+  "english": "pedestrian walkway",
+  "arabic": "ممر المشاة",
+  "domain": "civil works/quantities",
+  "notes": ""
+ },
+ {
+  "english": "administrative building",
+  "arabic": "المبنى الإداري",
+  "domain": "civil works/quantities",
+  "notes": ""
+ },
+ {
+  "english": "external metal roof",
+  "arabic": "السقف المعدني الخارجي",
+  "domain": "civil works/quantities",
+  "notes": ""
+ },
+ {
+  "english": "suspended ceiling",
+  "arabic": "السقف الداخلي المعلق",
+  "domain": "civil works/quantities",
+  "notes": ""
+ },
+ {
+  "english": "painting works",
+  "arabic": "أعمال الدهانات",
+  "domain": "civil works/quantities",
+  "notes": ""
+ },
+ {
+  "english": "main gate",
+  "arabic": "البوابة الخارجية",
+  "domain": "civil works/quantities",
+  "notes": ""
+ },
+ {
+  "english": "concrete paving",
+  "arabic": "التبطين بالخرسانة",
+  "domain": "civil works/quantities",
+  "notes": "تبطين أرضية مكان انتظار السيارات"
+ },
+ {
+  "english": "parking area",
+  "arabic": "مكان انتظار السيارات",
+  "domain": "civil works/quantities",
+  "notes": ""
+ },
+ {
+  "english": "site visit / field follow-up",
+  "arabic": "زيارة ميدانية / المتابعة الميدانية",
+  "domain": "civil works/quantities",
+  "notes": ""
+ },
+ {
+  "english": "expected completion date",
+  "arabic": "الموعد المتوقع للانتهاء",
+  "domain": "civil works/quantities",
+  "notes": ""
+ },
+ {
+  "english": "tender / bid",
+  "arabic": "مناقصة / عطاء",
+  "domain": "civil works/quantities",
+  "notes": ""
+ },
+ {
+  "english": "unit price",
+  "arabic": "سعر الوحدة / الفئة",
+  "domain": "civil works/quantities",
+  "notes": ""
+ },
+ {
+  "english": "variation order",
+  "arabic": "أمر تغيير / أعمال مستجدة",
+  "domain": "civil works/quantities",
+  "notes": ""
+ },
+ {
+  "english": "handover",
+  "arabic": "التسليم (الابتدائي/النهائي)",
+  "domain": "civil works/quantities",
+  "notes": ""
+ },
+ {
+  "english": "as-built drawings",
+  "arabic": "رسومات ما تم تنفيذه",
+  "domain": "civil works/quantities",
+  "notes": ""
+ },
+ {
+  "english": "reinforced concrete",
+  "arabic": "الخرسانة المسلحة",
+  "domain": "civil works/quantities",
+  "notes": ""
+ },
+ {
+  "english": "formwork / scaffolding",
+  "arabic": "الشدة الخشبية / السقالات",
+  "domain": "civil works/quantities",
+  "notes": ""
+ },
+ {
+  "english": "excavation and backfilling",
+  "arabic": "الحفر والردم",
+  "domain": "civil works/quantities",
+  "notes": ""
+ },
+ {
+  "english": "compaction",
+  "arabic": "الدمك",
+  "domain": "civil works/quantities",
+  "notes": ""
+ },
+ {
+  "english": "Primavera schedule / programme",
+  "arabic": "البرنامج الزمني",
+  "domain": "civil works/quantities",
+  "notes": ""
+ },
+ {
+  "english": "critical path",
+  "arabic": "المسار الحرج",
+  "domain": "civil works/quantities",
+  "notes": ""
+ },
+ {
+  "english": "outgoing letter number",
+  "arabic": "رقم الصادر",
+  "domain": "administration/formulas",
+  "notes": "never invent serials"
+ },
+ {
+  "english": "cover letter",
+  "arabic": "خطاب / كتاب تغطية",
+  "domain": "administration/formulas",
+  "notes": "الخطاب (NNN-2026) للقطاع بخصوص..."
+ },
+ {
+  "english": "Dear Sir / Greetings,",
+  "arabic": "تحية طيبة وبعد،",
+  "domain": "administration/formulas",
+  "notes": ""
+ },
+ {
+  "english": "In light of the tasks assigned to the Directorate",
+  "arabic": "في ضوء المهام المنوطة بالإدارة",
+  "domain": "administration/formulas",
+  "notes": "variant: المنوط بها للإدارة"
+ },
+ {
+  "english": "We have the honour to attach herewith",
+  "arabic": "نتشرف بأن نرفق لسيادتكم طيه",
+  "domain": "administration/formulas",
+  "notes": ""
+ },
+ {
+  "english": "In this regard",
+  "arabic": "وفي هذا الصدد",
+  "domain": "administration/formulas",
+  "notes": ""
+ },
+ {
+  "english": "Kindly take note and direct the necessary action",
+  "arabic": "برجاء التفضل بالإحاطة والعلم والتكرم بالتنبيه باتخاذ اللازم",
+  "domain": "administration/formulas",
+  "notes": ""
+ },
+ {
+  "english": "Please accept our highest respect",
+  "arabic": "وتفضلوا سيادتكم بقبول فائق الاحترام",
+  "domain": "administration/formulas",
+  "notes": ""
+ },
+ {
+  "english": "Kindly advise / direct as you deem appropriate",
+  "arabic": "رجاء التفضل بالإحاطة والتوجيه بما ترونه مناسبًا",
+  "domain": "administration/formulas",
+  "notes": ""
+ },
+ {
+  "english": "attachments",
+  "arabic": "مرفقات",
+  "domain": "administration/formulas",
+  "notes": ""
+ },
+ {
+  "english": "Director General",
+  "arabic": "مدير عام",
+  "domain": "administration/formulas",
+  "notes": "محمد صلاح عبد المعطي (confirmed)"
+ },
+ {
+  "english": "meeting minutes",
+  "arabic": "محضر اجتماع",
+  "domain": "administration/formulas",
+  "notes": "إنه في يوم... تم عقد اجتماع"
+ },
+ {
+  "english": "meeting proceedings",
+  "arabic": "وقائع الاجتماع",
+  "domain": "administration/formulas",
+  "notes": "ودارت وقائع الاجتماع كالآتي"
+ },
+ {
+  "english": "agenda items",
+  "arabic": "بنود جدول الأعمال",
+  "domain": "administration/formulas",
+  "notes": "minutes structure"
+ },
+ {
+  "english": "monthly photo report",
+  "arabic": "التقرير الشهري المصور",
+  "domain": "administration/formulas",
+  "notes": ""
+ },
+ {
+  "english": "compiled press report",
+  "arabic": "التقرير الصحفي المجمع",
+  "domain": "administration/formulas",
+  "notes": ""
+ },
+ {
+  "english": "monthly administration data",
+  "arabic": "البيانات الشهرية للإدارة",
+  "domain": "administration/formulas",
+  "notes": ""
+ },
+ {
+  "english": "preserving and documenting data",
+  "arabic": "حفظ وتوثيق البيانات",
+  "domain": "administration/formulas",
+  "notes": ""
+ },
+ {
+  "english": "correspondence exchanged",
+  "arabic": "المكاتبات المتبادلة",
+  "domain": "administration/formulas",
+  "notes": ""
+ },
+ {
+  "english": "maintenance reports",
+  "arabic": "تقارير الصيانة",
+  "domain": "administration/formulas",
+  "notes": ""
+ },
+ {
+  "english": "compressed file (rar)",
+  "arabic": "ملف مضغوط بصيغة (rar)",
+  "domain": "administration/formulas",
+  "notes": ""
+ },
+ {
+  "english": "fifth extension of the project agreement",
+  "arabic": "الامتداد الخامس من اتفاقية المشروع",
+  "domain": "administration/formulas",
+  "notes": "legal basis paragraph"
+ },
+ {
+  "english": "based on / pursuant to",
+  "arabic": "بناءً على / في إطار",
+  "domain": "administration/formulas",
+  "notes": ""
+ },
+ {
+  "english": "it was found during the visit that",
+  "arabic": "وقد تبين من خلال الزيارة ما يلي",
+  "domain": "administration/formulas",
+  "notes": ""
+ },
+ {
+  "english": "in light of the above, the Directorate recommends",
+  "arabic": "وفي ضوء ما تقدم، توصي الإدارة العامة لخزان أوين",
+  "domain": "administration/formulas",
+  "notes": ""
+ },
+ {
+  "english": "in coordination with",
+  "arabic": "بالتنسيق مع",
+  "domain": "administration/formulas",
+  "notes": ""
+ },
+ {
+  "english": "data, information and analysis",
+  "arabic": "بيانات ومعلومات وتحليل",
+  "domain": "administration/formulas",
+  "notes": ""
+ },
+ {
+  "english": "monitoring / follow-up",
+  "arabic": "متابعة / مراقبة",
+  "domain": "administration/formulas",
+  "notes": "متابعة كميات التصرفات؛ مراقبة كميات تصرفات المياه"
+ },
+ {
+  "english": "benefit–cost ratio (BCR)",
+  "arabic": "نسبة المنفعة إلى التكلفة",
+  "domain": "administration/formulas",
+  "notes": ""
+ },
+ {
+  "english": "internal rate of return (IRR)",
+  "arabic": "معدل العائد الداخلي",
+  "domain": "administration/formulas",
+  "notes": ""
+ },
+ {
+  "english": "net present value (NPV)",
+  "arabic": "صافي القيمة الحالية",
+  "domain": "administration/formulas",
+  "notes": ""
+ },
+ {
+  "english": "gross domestic product (GDP)",
+  "arabic": "الناتج المحلي الإجمالي",
+  "domain": "administration/formulas",
+  "notes": ""
+ },
+ {
+  "english": "multi-criteria analysis (MCA)",
+  "arabic": "التحليل متعدد المعايير",
+  "domain": "administration/formulas",
+  "notes": ""
+ },
+ {
+  "english": "UEAWCP — Uganda–Egypt Aquatic Weed Control Project",
+  "arabic": "المشروع المصري الأوغندي لمقاومة الحشائش المائية",
+  "domain": "abbreviations",
+  "notes": ""
+ },
+ {
+  "english": "FINTECS (consultants)",
+  "arabic": "شركة FINTECS الاستشارية",
+  "domain": "abbreviations",
+  "notes": ""
+ },
+ {
+  "english": "SEAWAT",
+  "arabic": "كود SEAWAT (نمذجة تداخل مياه البحر)",
+  "domain": "abbreviations",
+  "notes": "variable-density flow/transport code"
+ },
+ {
+  "english": "CMRI — Channel Maintenance Research Institute",
+  "arabic": "معهد بحوث صيانة القنوات المائية",
+  "domain": "abbreviations",
+  "notes": ""
+ },
+ {
+  "english": "NBI — Nile Basin Initiative",
+  "arabic": "مبادرة حوض النيل",
+  "domain": "abbreviations",
+  "notes": ""
+ },
+ {
+  "english": "FAO — Food and Agriculture Organization",
+  "arabic": "منظمة الأغذية والزراعة (الفاو)",
+  "domain": "abbreviations",
+  "notes": ""
+ },
+ {
+  "english": "ECMWF / ERA5",
+  "arabic": "المركز الأوروبي للتنبؤات الجوية / إعادة تحليل ERA5",
+  "domain": "abbreviations",
+  "notes": ""
+ },
+ {
+  "english": "NDVI — Normalised Difference Vegetation Index",
+  "arabic": "مؤشر الغطاء النباتي NDVI",
+  "domain": "abbreviations",
+  "notes": ""
+ },
+ {
+  "english": "GIS / GPS",
+  "arabic": "نظم المعلومات الجغرافية / نظام تحديد المواقع",
+  "domain": "abbreviations",
+  "notes": ""
+ },
+ {
+  "english": "ILEC — International Lake Environment Committee",
+  "arabic": "اللجنة الدولية لبيئة البحيرات",
+  "domain": "abbreviations",
+  "notes": ""
+ },
+ {
+  "english": "MAAIF (Uganda)",
+  "arabic": "وزارة الزراعة والثروة الحيوانية والسمكية الأوغندية",
+  "domain": "abbreviations",
+  "notes": ""
+ },
+ {
+  "english": "MFPED (Uganda)",
+  "arabic": "وزارة المالية والتخطيط والتنمية الاقتصادية الأوغندية",
+  "domain": "abbreviations",
+  "notes": ""
+ },
+ {
+  "english": "UBOS — Uganda Bureau of Statistics",
+  "arabic": "مكتب الإحصاء الأوغندي",
+  "domain": "abbreviations",
+  "notes": ""
+ },
+ {
+  "english": "REMA — Rwanda Environment Management Authority",
+  "arabic": "هيئة إدارة البيئة الرواندية",
+  "domain": "abbreviations",
+  "notes": ""
+ },
+ {
+  "english": "ACP — Agence Congolaise de Presse",
+  "arabic": "وكالة الأنباء الكونغولية",
+  "domain": "abbreviations",
+  "notes": ""
+ },
+ {
+  "english": "UGX / USD",
+  "arabic": "شلن أوغندي / دولار أمريكي",
+  "domain": "abbreviations",
+  "notes": ""
+ }
+]
